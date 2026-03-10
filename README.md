@@ -210,3 +210,15 @@ aws-cost-auditor/
 - Cost Explorer data has up to a 24-hour delay, so very recent spend may not appear.
 - Stopped instance cost estimates are not included (they vary by attached storage), only EBS and EIP waste is estimated.
 - No cross-account support in this version.
+
+---
+
+## Author
+
+**Ndohnwi Declan** - AWS Cloud & Cybersecurity Engineer
+
+GitHub: [@ndeclanx](https://github.com/ndeclanx)
+
+CompTIA Security+ | Google Cybersecurity Certified
+
+Available for consulting engagements in cloud security and infrastructure.
