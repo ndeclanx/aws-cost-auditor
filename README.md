@@ -219,6 +219,6 @@ aws-cost-auditor/
 
 GitHub: [@ndeclanx](https://github.com/ndeclanx)
 
-CompTIA Security+ | Google Cybersecurity Certified
+CompTIA Security+ | AWS Cloud Certified
 
 Available for consulting engagements in cloud security and infrastructure.
